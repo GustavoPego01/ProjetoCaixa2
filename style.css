@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Segoe UI, sans-serif;
+}
+
+body {
+    background: #e8edf5;
+    padding: 30px;
+}
+
+.pdv {
+    max-width: 1200px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .15);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+.entrada {
+    display: flex;
+    gap: 10px;
+
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+button {
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #2563eb;
+    color: white;
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+}
+
+tbody tr {
+    border-bottom: 1px solid #ddd;
+}
+
+.qtd-btn {
+    padding: 5px 10px;
+    margin: 0 3px;
+}
+
+.remover {
+    background: #dc2626;
+}
+
+.pagamento {
+    margin-top: 25px;
+}
+
+.resumo {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+#total {
+    color: #16a34a;
+}
+
+#troco {
+    color: #2563eb;
+}
+
+.acoes {
+    margin-top: 25px;
+    display: flex;
+    gap: 10px;
+}
+

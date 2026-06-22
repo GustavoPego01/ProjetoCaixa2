@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>PDV</title>
+</head>
+<body>
+    <div class="pdv">
+        <header>
+        <h1> PDV - Sistema de Caixa </h1>
+
+        <div id="dataHora"></div>
+        </header>
+
+        <section class="entrada">
+            <input type="text" id="busca" placeholder="Codígo ou Nome">
+
+            <input type="text" id="quantidade" value="1" min="1">
+
+            <button onclick="adicionarProduto()">
+                Adicionar
+            </button>
+        </section>
+
+        <section class="carrinho">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Cód</th>
+                        <th>Produto</th>
+                        <th>Qtd</th>
+                        <th>Unitário</th>
+                        <th>Subtotal</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="carrinhoBody"></tbody>
+            </table>
+        </section>
+
+        <section class="pagamento">
+            <div class="resumo">
+                <h2>
+                    Total:
+                    R$ <span id="total">0.00</span>
+                </h2>
+
+                <input type="number" id="valorPago" placeholder="Valor Pago">
+
+                <button onclick="calcularTroco()">
+                    Calcular Troco
+                </button>
+
+                <h2>
+                    Troco:
+                    R$ <span id="troco">0.00</span>
+                </h2>
+            </div>
+        </section>
+
+        <section class="acoes">
+            <button onclick="finalizarVenda()">Finalizar Venda</button>
+
+            <button onclick="novaVenda()">Nova Venda</button>
+        </section>
+    </div>
+
+    <audio id="bip">
+        <source src="bip.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
